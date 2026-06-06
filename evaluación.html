@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tipos de Evaluación en Informática</title>
+
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+    font-family:'Segoe UI',sans-serif;
+    background:linear-gradient(135deg,#eef5ff,#dfefff);
+    color:#333;
+}
+
+
+header{
+    background:linear-gradient(135deg,#0d6efd,#00b4d8);
+    color:white;
+    text-align:center;
+    padding:40px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.2);
+}
+
+
+header h1{
+    font-size:2.5rem;
+    margin-bottom:10px;
+}
+
+
+header p{
+    font-size:1.1rem;
+}
+
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    padding:30px;
+}
+
+
+.card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    margin-bottom:30px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    transition:.3s;
+}
+
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+
+.card img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+}
+
+
+.card-content{
+    padding:25px;
+}
+
+
+.card h2{
+    color:#0d6efd;
+    margin-bottom:15px;
+}
+
+
+.botones{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+    margin-top:15px;
+}
+
+
+button{
+    background:#0d6efd;
+    color:white;
+    border:none;
+    padding:12px 18px;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:.3s;
+}
+
+
+button:hover{
+    background:#084298;
+}
+
+
+.contenido{
+    display:none;
+    margin-top:15px;
+    padding:15px;
+    border-left:5px solid #0d6efd;
+    background:#f5f9ff;
+    border-radius:10px;
+    animation:fade .4s;
+}
+
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(-10px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+
+.justificacion{
+    background:white;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+
+.justificacion h2{
+    color:#0d6efd;
+    margin-bottom:15px;
+}
+
+
+footer{
+    margin-top:40px;
+    text-align:center;
+    padding:25px;
+    background:#0d6efd;
+    color:white;
+}
+</style>
+</head>
+
+
+<body>
+
+
+<header>
+    <h1> Tipos de Evaluación en Informática</h1>
+    <p>Ejemplos aplicados al área de Programación</p>
+</header>
+
+
+<div class="container">
+
+
+    <!-- DIAGNÓSTICA -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1200" alt="Evaluación Diagnóstica">
+
+
+        <div class="card-content">
+            <h2> Evaluación Diagnóstica</h2>
+
+
+            <div class="botones">
+                <button onclick="toggle('diag-def')">Definición</button>
+                <button onclick="toggle('diag-ej')">Ejemplo</button>
+            </div>
+
+
+            <div class="contenido" id="diag-def">
+                La evaluación diagnóstica se realiza antes de comenzar una unidad de aprendizaje. Su finalidad es identificar los conocimientos previos, habilidades y experiencias que poseen los estudiantes para planificar adecuadamente las actividades de enseñanza.
+            </div>
+
+
+            <div class="contenido" id="diag-ej">
+                Antes de comenzar el tema "Estructuras Condicionales en Python", los estudiantes responden un cuestionario en línea para identificar si conocen variables, operadores y tipos de datos.
+            </div>
+        </div>
+    </div>
+
+
+    <!-- FORMATIVA -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1200" alt="Evaluación Formativa">
+
+
+        <div class="card-content">
+            <h2>Evaluación Formativa</h2>
+
+
+            <div class="botones">
+                <button onclick="toggle('form-def')">Definición</button>
+                <button onclick="toggle('form-ej')">Ejemplo</button>
+            </div>
+
+
+            <div class="contenido" id="form-def">
+                La evaluación formativa se desarrolla durante el proceso de enseñanza y aprendizaje. Permite obtener información continua sobre los avances de los estudiantes y ofrecer retroalimentación para mejorar su desempeño.
+            </div>
+
+
+            <div class="contenido" id="form-ej">
+                Durante una práctica de programación, el docente observa cómo los estudiantes resuelven ejercicios con estructuras condicionales y proporciona sugerencias para corregir errores y mejorar el código.
+            </div>
+        </div>
+    </div>
+
+
+    <!-- SUMATIVA -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1200" alt="Evaluación Sumativa">
+
+
+        <div class="card-content">
+            <h2> Evaluación Sumativa</h2>
+
+
+            <div class="botones">
+                <button onclick="toggle('sum-def')">Definición</button>
+                <button onclick="toggle('sum-ej')">Ejemplo</button>
+            </div>
+
+
+            <div class="contenido" id="sum-def">
+                La evaluación sumativa se realiza al finalizar una unidad o proceso educativo con el propósito de valorar el grado de logro de los aprendizajes esperados.
+            </div>
+
+
+            <div class="contenido" id="sum-ej">
+                Los estudiantes desarrollan una aplicación en Python que utiliza estructuras condicionales para resolver un problema planteado por el docente y presentan el proyecto final para su evaluación.
+            </div>
+        </div>
+    </div>
+
+
+    <!-- AUTOEVALUACIÓN Y COEVALUACIÓN -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=1200" alt="Autoevaluación y Coevaluación">
+
+
+        <div class="card-content">
+            <h2> Autoevaluación y Coevaluación</h2>
+
+
+            <div class="botones">
+                <button onclick="toggle('auto-def')">Definición</button>
+                <button onclick="toggle('auto-ej')">Ejemplo</button>
+            </div>
+
+
+            <div class="contenido" id="auto-def">
+                La autoevaluación permite que los estudiantes reflexionen sobre su propio aprendizaje y desempeño. La coevaluación consiste en la valoración realizada entre compañeros, promoviendo la crítica constructiva y el trabajo colaborativo.
+            </div>
+
+
+            <div class="contenido" id="auto-ej">
+                Al finalizar un proyecto grupal, cada integrante completa una rúbrica valorando su participación y posteriormente evalúa el aporte de sus compañeros al trabajo desarrollado.
+            </div>
+        </div>
+    </div>
+
+
+    <!-- JUSTIFICACIÓN -->
+    <div class="justificacion">
+        <h2> Justificación Pedagógica</h2>
+
+
+        <p>
+            La combinación de los diferentes tipos de evaluación permite obtener una visión integral del aprendizaje. La evaluación diagnóstica identifica los conocimientos previos de los estudiantes; la evaluación formativa acompaña el proceso y proporciona retroalimentación constante; la evaluación sumativa permite verificar el nivel de logro alcanzado; mientras que la autoevaluación y la coevaluación fomentan la reflexión crítica, la autonomía y el trabajo colaborativo. En conjunto, estas estrategias contribuyen a una enseñanza más inclusiva, participativa y centrada en el estudiante.
+        </p>
+    </div>
+
+
+</div>
+
+
+<footer>
+     Actividad de Evaluación Educativa - Informática
+</footer>
+
+
+<script>
+function toggle(id){
+    let elemento = document.getElementById(id);
+
+
+    if(elemento.style.display === "block"){
+        elemento.style.display = "none";
+    }else{
+        elemento.style.display = "block";
+    }
+}
+</script>
+
+
+</body>
+</html>
